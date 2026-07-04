@@ -23,7 +23,7 @@
 #### Window: 
 
 မူရင်း: [https://rust-lang.org/tools/install/](https://rust-lang.org/tools/install/)
-ဒါမှမဟုတ် ဒီအောက်ကနေ အလွယ်ယူလည်းရတယ်။ မူရင်းကသွား ဒေါင်းရင် ပိုကောင်းတာပေါ့။ ကိုယ့်စက်နဲ့ ကိုက်မယ့် တစ်ခုခုကို ဒေါင်းပြီး အင်စတောရုံပဲ။ 
+ဒါမှမဟုတ် ဒီအောက်ကနေ အလွယ်ယူလည်းရတယ်။ မူရင်းကသွား ဒေါင်းရင် ပိုကောင်းတာပေါ့။ ကိုယ့်စက်နဲ့ ကိုက်မယ့် တစ်ခုခုကို ဒေါင်းပြီး install ရုံပဲ။ 
 
 32-bit: [https://static.rust-lang.org/rustup/dist/i686-pc-windows-msvc/rustup-init.exe](https://static.rust-lang.org/rustup/dist/i686-pc-windows-msvc/rustup-init.exe)
 
