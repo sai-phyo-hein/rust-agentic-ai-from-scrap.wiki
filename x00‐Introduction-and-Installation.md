@@ -40,7 +40,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 ### Install ပြီးရင်
 Window: 
-1. cmd ကိုဖွင့် (Win + R > cmd > Enter) 
+1. powrshell ကိုဖွင့် (Win + R > powershell > Enter [or] start > powershell) 
 2. `rustc --version` ရေးပြီး Enter ခေါက်၊ Error မတက် `rustc x.xx.xx` ဆိုရင် Ok
 3. `cargo --version` ရေးပြီး Enter ခေါက်၊ Error မတက် `cargo x.xx.xx` ဆိုရင် Ok
 
