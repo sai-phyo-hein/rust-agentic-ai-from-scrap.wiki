@@ -41,13 +41,13 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ### Install ပြီးရင်
 Window: 
 1. cmd ကိုဖွင့် (Win + R > cmd > Enter) 
-2. `rustc --version` ရေးပြီး Enter ခေါက်၊ Error မတက်ရင် Ok
-3. `cargo --version` ရေးပြီး Enter ခေါက်၊ Error မတက်ရင် Ok
+2. `rustc --version` ရေးပြီး Enter ခေါက်၊ Error မတက် `rustc x.xx.xx` ဆိုရင် Ok
+3. `cargo --version` ရေးပြီး Enter ခေါက်၊ Error မတက် `cargo x.xx.xx` ဆိုရင် Ok
 
 Linux/ Mac/ Termux: 
 1. terminal အသစ်ဖွင့်
-2. `rustc --version` ရေးပြီး Enter ခေါက်၊ Error မတက်ရင် Ok
-3. `cargo --version` ရေးပြီး Enter ခေါက်၊ Error မတက်ရင် Ok
+2. `rustc --version` ရေးပြီး Enter ခေါက်၊ Error မတက် `rustc x.xx.xx` ဆိုရင် Ok
+3. `cargo --version` ရေးပြီး Enter ခေါက်၊ Error မတက် `cargo x.xx.xx` ဆိုရင် Ok
 
 ဒါဆို စ'ကုတ်လို့ရပြီ။ p.s. ယားလို့ကုတ်တာမဟုတ်။ 
 
